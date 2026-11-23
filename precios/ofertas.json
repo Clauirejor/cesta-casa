@@ -236,19 +236,6 @@
    "url": "https://assets.leaflets.schwarz/leaflets/pdfs/01a1c9d7-387e-7dae-b72e-71271e179c91/FOLLETO-ALIMENTACION-23-11-23-11-26-29-11-26-00.pdf"
   },
   {
-   "nombre": "Bebida de almendras",
-   "super": "Lidl",
-   "producto": "Bebida de almendras ecológica Vemondo",
-   "precio": 1.39,
-   "antes": 1.45,
-   "unidad": "ud",
-   "formato": "1 l",
-   "desde": "2026-11-23",
-   "hasta": "2026-11-29",
-   "fuente": "Folleto Lidl (bajada permanente)",
-   "url": "https://assets.leaflets.schwarz/leaflets/pdfs/01a1c9d7-387e-7dae-b72e-71271e179c91/FOLLETO-ALIMENTACION-23-11-23-11-26-29-11-26-00.pdf"
-  },
-  {
    "nombre": "Aceite de oliva virgen extra",
    "super": "Carrefour",
    "producto": "Aceite de oliva virgen extra Coosur",
@@ -444,19 +431,6 @@
    "url": "https://radarsuper.com/carrefour/p/pasta-espaguetis-garofalo-500-g-carrefour"
   },
   {
-   "nombre": "Café en cápsulas",
-   "super": "Carrefour",
-   "producto": "Cápsulas Dolce Gusto Ristretto Ardenza",
-   "precio": 7.29,
-   "antes": 8.55,
-   "unidad": "ud",
-   "formato": "30 ud",
-   "desde": "2026-11-23",
-   "hasta": "2026-11-29",
-   "fuente": "RadarSuper (bajada de precio online)",
-   "url": "https://radarsuper.com/carrefour/p/cafe-capsulas-ristretto-ardenza-nescafe-dolce-gusto-30-ud-nescafe-dolce-gusto-carrefour"
-  },
-  {
    "nombre": "Desodorante",
    "super": "Carrefour",
    "producto": "Desodorante spray Dove Advanced Care",
@@ -470,19 +444,6 @@
    "url": "https://radarsuper.com/carrefour/p/desodorante-en-spray-pepino-advanced-care-dove-200-ml-carrefour"
   },
   {
-   "nombre": "Champú",
-   "super": "Carrefour",
-   "producto": "Champú Pantene Pro-V cuidado clásico",
-   "precio": 3.55,
-   "antes": 4.15,
-   "unidad": "ud",
-   "formato": "325 ml",
-   "desde": "2026-11-23",
-   "hasta": "2026-11-29",
-   "fuente": "RadarSuper (bajada de precio online)",
-   "url": "https://radarsuper.com/carrefour/p/champu-cuidado-clasico-pantene-pro-v-325-ml-carrefour"
-  },
-  {
    "nombre": "Detergente",
    "super": "Carrefour",
    "producto": "Detergente cápsulas Wipp Express Power Caps",
@@ -494,32 +455,6 @@
    "hasta": "2026-11-29",
    "fuente": "RadarSuper (bajada de precio online)",
    "url": "https://radarsuper.com/carrefour/p/detergente-en-capsulas-limpieza-profunda-power-caps-wipp-express-33-lavados-carrefour"
-  },
-  {
-   "nombre": "Espuma de afeitar",
-   "super": "Carrefour",
-   "producto": "Espuma de afeitar Gillette Series",
-   "precio": 3.45,
-   "antes": 4.05,
-   "unidad": "ud",
-   "formato": "200 ml",
-   "desde": "2026-11-23",
-   "hasta": "2026-11-29",
-   "fuente": "RadarSuper (bajada de precio online)",
-   "url": "https://radarsuper.com/carrefour/p/espuma-de-afeitar-refrescante-con-eucalipto-para-piel-sensible-series-gillette-200-ml-carrefour"
-  },
-  {
-   "nombre": "Cava",
-   "super": "Carrefour",
-   "producto": "Cava Codorníu Cuvée Original brut",
-   "precio": 6.95,
-   "antes": 8.15,
-   "unidad": "ud",
-   "formato": "75 cl",
-   "desde": "2026-11-23",
-   "hasta": "2026-11-29",
-   "fuente": "RadarSuper (bajada de precio online)",
-   "url": "https://radarsuper.com/carrefour/p/cava-codorniu-cuvee-original-brut-ecologico-75-cl-carrefour"
   },
   {
    "nombre": "Mandarina",
@@ -717,19 +652,6 @@
    "url": "https://radarsuper.com/dia/p/cerveza-sin-alcohol-pack-12-x-33-cl-dia-ramblers-dia"
   },
   {
-   "nombre": "Cerveza",
-   "super": "Dia",
-   "producto": "Cerveza Amstel",
-   "precio": 6.79,
-   "antes": 8.99,
-   "unidad": "ud",
-   "formato": "12 x 33 cl",
-   "desde": "2026-11-23",
-   "hasta": "2026-11-24",
-   "fuente": "RadarSuper (bajada de precio online)",
-   "url": "https://radarsuper.com/dia/p/cerveza-pack-12-x-33-cl-amstel-3-96l-dia"
-  },
-  {
    "nombre": "Galletas María",
    "super": "Dia",
    "producto": "Galletas La Buena María Fontaneda",
@@ -741,19 +663,6 @@
    "hasta": "2026-11-24",
    "fuente": "RadarSuper (bajada de precio online)",
    "url": "https://radarsuper.com/dia/p/galletas-desayuno-buena-maria-800-g-fontaneda-707g-dia"
-  },
-  {
-   "nombre": "Desodorante",
-   "super": "Dia",
-   "producto": "Desodorante stick Old Spice",
-   "precio": 2.99,
-   "antes": 3.99,
-   "unidad": "ud",
-   "formato": "50 ml",
-   "desde": "2026-11-23",
-   "hasta": "2026-11-24",
-   "fuente": "RadarSuper (bajada de precio online)",
-   "url": "https://radarsuper.com/dia/p/desodorante-stick-captain-50-ml-old-spice-dia"
   },
   {
    "nombre": "Brócoli",
@@ -977,17 +886,160 @@
    "url": "https://folleto.net/aldi/ofertas/"
   },
   {
-   "nombre": "Vino blanco",
-   "super": "Aldi",
-   "producto": "Vino blanco verdejo DOP Rueda",
-   "precio": 3.69,
-   "antes": 5.59,
+   "nombre": "Naranja",
+   "super": "Mercadona",
+   "producto": "Naranjas malla",
+   "precio": 4.65,
+   "antes": 5.85,
    "unidad": "ud",
-   "formato": "75 cl",
-   "desde": "2026-11-23",
+   "formato": "3 kg",
+   "desde": "2026-11-21",
    "hasta": "2026-11-29",
-   "fuente": "Folleto Aldi (folleto.net)",
-   "url": "https://folleto.net/aldi/ofertas/"
+   "fuente": "El Confidencial Digital",
+   "url": "https://www.elconfidencialdigital.com/mercadona/mercadona-baja-120-euros-precio-naranjas-malla-tres-kilos-cuesta-ahora-465-euros/202611211100001504575.html"
+  },
+  {
+   "nombre": "Pimiento rojo",
+   "super": "Mercadona",
+   "producto": "Pimiento rojo (pieza)",
+   "precio": 0.46,
+   "antes": 0.73,
+   "unidad": "ud",
+   "formato": "1 pieza",
+   "desde": "2026-11-21",
+   "hasta": "2026-11-29",
+   "fuente": "Quefalta (bajada de precio online)",
+   "url": "https://quefalta.es/producto/?p=mercadona/69310"
+  },
+  {
+   "nombre": "Calabacín",
+   "super": "Mercadona",
+   "producto": "Calabacín blanco (pieza)",
+   "precio": 0.64,
+   "antes": 0.75,
+   "unidad": "ud",
+   "formato": "1 pieza",
+   "desde": "2026-11-21",
+   "hasta": "2026-11-29",
+   "fuente": "Quefalta (bajada de precio online)",
+   "url": "https://quefalta.es/producto/?p=mercadona/26138"
+  },
+  {
+   "nombre": "Pera",
+   "super": "Mercadona",
+   "producto": "Pera limonera (pieza)",
+   "precio": 0.59,
+   "antes": 0.7,
+   "unidad": "ud",
+   "formato": "1 pieza",
+   "desde": "2026-11-21",
+   "hasta": "2026-11-29",
+   "fuente": "Quefalta (bajada de precio online)",
+   "url": "https://quefalta.es/producto/?p=mercadona/69339"
+  },
+  {
+   "nombre": "Pechuga de pollo",
+   "super": "Mercadona",
+   "producto": "Pechugas enteras de pollo",
+   "precio": 3.33,
+   "antes": 4.03,
+   "unidad": "ud",
+   "formato": "0,58 kg",
+   "desde": "2026-11-21",
+   "hasta": "2026-11-29",
+   "fuente": "RadarSuper (bajada de precio online)",
+   "url": "https://radarsuper.com/mercadona/p/pechugas-enteras-pollo-bandeja-3724"
+  },
+  {
+   "nombre": "Pechuga de pollo",
+   "super": "Mercadona",
+   "producto": "Filetes de pechuga de pollo certificado 50% maíz",
+   "precio": 5.0,
+   "antes": 6.02,
+   "unidad": "ud",
+   "formato": "0,59 kg",
+   "desde": "2026-11-21",
+   "hasta": "2026-11-29",
+   "fuente": "RadarSuper (bajada de precio online)",
+   "url": "https://radarsuper.com/mercadona/p/filetes-pechuga-pollo-certificado-alimentado-50-maiz-bandeja"
+  },
+  {
+   "nombre": "Chuletas de cerdo",
+   "super": "Mercadona",
+   "producto": "Chuletas de lomo de cerdo finas",
+   "precio": 3.11,
+   "antes": 3.66,
+   "unidad": "ud",
+   "formato": "0,53 kg",
+   "desde": "2026-11-21",
+   "hasta": "2026-11-29",
+   "fuente": "RadarSuper (bajada de precio online)",
+   "url": "https://radarsuper.com/mercadona/p/chuletas-lomo-cerdo-finas-bandeja"
+  },
+  {
+   "nombre": "Queso de untar",
+   "super": "Mercadona",
+   "producto": "Queso de untar Philadelphia original",
+   "precio": 1.95,
+   "antes": 2.9,
+   "unidad": "ud",
+   "formato": "270 g",
+   "desde": "2026-11-21",
+   "hasta": "2026-11-29",
+   "fuente": "RadarSuper (bajada de precio online)",
+   "url": "https://radarsuper.com/mercadona/p/queso-untar-original-philadelphia-tarrina"
+  },
+  {
+   "nombre": "Cerveza",
+   "super": "Mercadona",
+   "producto": "Cerveza clásica Mahou",
+   "precio": 4.92,
+   "antes": 7.32,
+   "unidad": "ud",
+   "formato": "12 x 33 cl",
+   "desde": "2026-11-21",
+   "hasta": "2026-11-29",
+   "fuente": "Quefalta (bajada de precio online)",
+   "url": "https://quefalta.es/producto/?p=mercadona/16442"
+  },
+  {
+   "nombre": "Refresco de cola",
+   "super": "Mercadona",
+   "producto": "Coca-Cola",
+   "precio": 2.7,
+   "antes": 3.3,
+   "unidad": "ud",
+   "formato": "2,5 l",
+   "desde": "2026-11-21",
+   "hasta": "2026-11-29",
+   "fuente": "RadarSuper (bajada de precio online)",
+   "url": "https://radarsuper.com/mercadona/p/refresco-coca-cola"
+  },
+  {
+   "nombre": "Detergente",
+   "super": "Mercadona",
+   "producto": "Detergente Ariel Pods todo en 1 frescor floral",
+   "precio": 4.85,
+   "antes": 6.9,
+   "unidad": "ud",
+   "formato": "caja",
+   "desde": "2026-11-21",
+   "hasta": "2026-11-29",
+   "fuente": "Quefalta (bajada de precio online)",
+   "url": "https://quefalta.es/producto/?p=mercadona/14713"
+  },
+  {
+   "nombre": "Pasta de dientes",
+   "super": "Mercadona",
+   "producto": "Dentífrico blanqueante Sensodyne",
+   "precio": 2.95,
+   "antes": 3.95,
+   "unidad": "ud",
+   "formato": "75 ml",
+   "desde": "2026-11-21",
+   "hasta": "2026-11-29",
+   "fuente": "RadarSuper (bajada de precio online)",
+   "url": "https://radarsuper.com/mercadona/p/dentifrico-blanqueante-sensodyne-tubo"
   }
  ]
 }
