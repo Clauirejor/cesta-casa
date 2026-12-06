@@ -873,7 +873,20 @@ function vDespensa(){const q=norm(S.despQ);
   {const sp=[...new Set(S.t.despensa.filter(d=>d.super!=='Regalo'&&!ofertas(d.nombre).length).map(d=>d.nombre))];
    if(sp.length)html+=`<button class="glass alert" data-a="irSinPrecio" style="text-align:left;width:100%;border:1px solid var(--glass-line)"><span class="ic">🏷️</span><span class="grow"><b>${sp.length} ${sp.length===1?'producto de la despensa sin precio':'productos de la despensa sin precio'}</b><span class="small">¿Quieres actualizarlos? ${esc(sp.slice(0,3).join(', '))}${sp.length>3?'…':''}</span></span>${svg('chevR','chev-r')}</button>`}
   html+=`<button class="btn gl" data-a="addDesp">${svg('plus')}Añadir o actualizar productos</button>`;
+  html+=`<button class="btn gl" data-a="vaciarDesp" style="color:var(--red);margin-top:8px">${svg('trash')}Vaciar la despensa</button>`;
   return {top,keep,body:html.replace('<div class="rows"><div class="it" style="border-top-color:var(--sep)">','<div class="rows"><div class="it" style="border-top:0">')}}
+/* vaciar la despensa entera, o solo lo que lleva mucho tiempo apuntado */
+const diasDesde=d=>(Date.now()-new Date(d.created_at||0).getTime())/864e5;
+function vaciarCuenta(k){const l=S.t.despensa;return k==='todo'?l:l.filter(d=>diasDesde(d)>+k)}
+A.vaciarDesp=()=>{const n=S.t.despensa.length;const op=(k,t)=>{const c=vaciarCuenta(k).length;return `<label class="opt" style="padding:10px 14px;gap:10px"><input type="radio" name="vd" value="${k}" ${k==='todo'?'checked':''} ${c?'':'disabled'} style="width:22px;height:22px"><span class="grow">${t}<span class="tiny muted" style="display:block">${c} ${c===1?'producto':'productos'}</span></span></label>`};
+  sheet(`<h2>Vaciar la despensa</h2><p class="small muted" style="margin:0">Borra lo apuntado en la despensa para empezar de cero. <b>No se tocan</b> los artículos, los precios, la lista de la compra ni las recetas.</p>
+   <div class="glass list-plain">${op('todo','🗑 Todo lo de la despensa')}${op('90','Solo lo apuntado hace más de 3 meses')}${op('30','Solo lo apuntado hace más de 1 mes')}</div>
+   <button class="btn red" data-a="vaciarDespOk">Vaciar</button><button class="btn gl" data-a="close">Cancelar</button>`)};
+A.vaciarDespOk=async(d,b)=>{const k=($('input[name=vd]:checked')||{}).value||'todo';const l=vaciarCuenta(k);if(!l.length){toast('No hay nada que borrar.');return}
+  if(b.dataset.ok!=='1'){b.dataset.ok='1';b.textContent=`¿Seguro? Toca otra vez para borrar ${l.length} ${l.length===1?'producto':'productos'}`;return}
+  S.despCopia=l.map(({id,hogar_id,...x})=>x);await rem('despensa',l.map(x=>x.id));closeSheet();
+  toast(`🗑 Despensa vaciada: ${l.length} ${l.length===1?'producto borrado':'productos borrados'}`,`<button class="act" data-a="vaciarDespDeshacer">Deshacer</button>`)};
+A.vaciarDespDeshacer=async()=>{const c=S.despCopia;S.despCopia=null;if(!c||!c.length)return;await ins('despensa',c);toast(`Recuperados ${c.length} productos`)};
 function recetasCon(nombres){const ks=nombres.map(norm);return S.t.recetas.map(r=>({...r,usa:(r.ingredientes||[]).filter(i=>ks.some(k=>norm(i.nombre)===k||norm(i.nombre).includes(k)||k.includes(norm(i.nombre)))).map(i=>i.nombre)})).filter(r=>r.usa.length).sort((a,b)=>b.usa.length-a.usa.length).slice(0,6)}
 
 /* ---------- PRECIOS ---------- */
